@@ -1,0 +1,38 @@
+const Bookmark2 = (props: React.SVGProps<SVGSVGElement>) => {
+  return (
+    <svg width='18' height='18' viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg' {...props}>
+      <mask
+        id='mask0_4110_105257'
+        style={{ maskType: 'alpha' }}
+        maskUnits='userSpaceOnUse'
+        x='0'
+        y='0'
+        width='18'
+        height='18'
+      >
+        <mask
+          id='mask1_4110_105257'
+          style={{ maskType: 'alpha' }}
+          maskUnits='userSpaceOnUse'
+          x='0'
+          y='0'
+          width='18'
+          height='18'
+        >
+          <rect width='18' height='18' fill='currentColor' />
+        </mask>
+        <g mask='url(#mask1_4110_105257)'>
+          <path
+            d='M3.75 15.75C3.3375 15.75 2.98438 15.6031 2.69063 15.3094C2.39688 15.0156 2.25 14.6625 2.25 14.25V3.75C2.25 3.3375 2.39688 2.98438 2.69063 2.69063C2.98438 2.39688 3.3375 2.25 3.75 2.25H14.25C14.6625 2.25 15.0156 2.39688 15.3094 2.69063C15.6031 2.98438 15.75 3.3375 15.75 3.75V14.25C15.75 14.6625 15.6031 15.0156 15.3094 15.3094C15.0156 15.6031 14.6625 15.75 14.25 15.75H3.75ZM3.75 3.75V14.25H14.25V3.75H12.75V9L10.875 7.875L9 9V3.75H3.75Z'
+            fill='currentColor'
+          />
+        </g>
+      </mask>
+      <g mask='url(#mask0_4110_105257)'>
+        <rect width='18' height='18' fill='currentColor' />
+      </g>
+    </svg>
+  )
+}
+
+export default Bookmark2

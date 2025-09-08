@@ -1,0 +1,14 @@
+{
+  "extends": "next/core-web-vitals",
+  "rules": {
+    "react/no-unescaped-entities": "off",
+    "react/jsx-key": "off",
+    "react/no-unknown-property": ["error", { "ignore": ["css", "cmdk-input-wrapper"] }],
+    "no-unused-vars": "off",
+    "no-console": "off",
+    "import/no-anonymous-default-export": "off",
+    "react-hooks/exhaustive-deps": ["off"],
+    "@next/next/no-img-element": "off",
+    "jsx-a11y/role-has-required-aria-props": "off"
+  }
+}
